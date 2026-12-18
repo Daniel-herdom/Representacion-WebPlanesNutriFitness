@@ -1,0 +1,23 @@
+{
+  "id": "FIT-1234",
+  "titulo": "Plan de Fuerza Total",
+  "descripcion": "Rutina intensiva orientada a la ganancia de masa muscular y fuerza base.",
+  "dificultad": "Intermedio",
+  "duracionSemanas": 12,
+  "fechaCreacion": "2026-10-17",
+  "requiereEquipamiento": true,
+  "caloriasEstimadas": 450,
+  "autor": "Carlos Trainer",
+  "ejercicios": [
+    {
+      "nombre": "Sentadillas con barra",
+      "series": 4,
+      "repeticiones": 10
+    },
+    {
+      "nombre": "Press de banca",
+      "series": 3,
+      "repeticiones": 12
+    }
+  ]
+}
