@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs= "http://www.w3.org/2001/XMLSchema">
+	<xs:element name="usuario">
+        <xs:complexType>
+            <xs:sequence>
+
+            <!-- DATOS OBLIGATORIOS -->
+            <xs:element name="nombre" type="xs:string"/>
+
+            <xs:element name="nombre_usuario">
+                <xs:simpleType>
+                    <xs:restriction base="xs:string"> <!--RESTRICCION PARA EL NOMBRE DE USUARIO-->
+                        <xs:minLength value="4"/>
+                        <xs:maxLength value="15"/>
+                    </xs:restriction>
+                </xs:simpleType>
+            </xs:element>
+
+            <xs:element name="email" type="xs:string"/>
+
+            <xs:element name="password">
+                <xs:simpleType>
+                    <xs:restriction base="xs:string"> <!--RESTRICCION PARA EL PATRON DE LA PASSWORD-->
+                        <xs:pattern value="[a-zA-Z0-9]{8,}"/>
+                    </xs:restriction>
+                </xs:simpleType>
+            </xs:element>
+
+            
+            <xs:element name="edad">
+                <xs:simpleType>
+                    <xs:restriction base="xs:integer"> <!-- RESTRICCION PARA EL RANGO DE EDAD -->
+                        <xs:minInclusive value="13"/>
+                        <xs:maxInclusive value="120"/>
+                    </xs:restriction>
+                </xs:simpleType>
+            </xs:element>
+
+
+            <xs:element name="fecha_registro" type="xs:date"/>
+            <xs:element name="estatura" type="xs:decimal"/>
+            <xs:element name="peso" type="xs:decimal"/>
+            <xs:element name="premium" type="xs:boolean"/>
+            
+            <!--DATOS OPCIONALES-->
+            <xs:element name="descripcion" type="xs:string" minOccurs="0"/>
+            <xs:element name="foto_perfil" type="xs:string" minOccurs="0"/>
+
+            <!-- ARRAY CON ELEMENTOS TIPADOS -->
+            <xs:element name="videos_guardados">
+                <xs:complexType>
+                    <xs:sequence>
+                        <xs:element name="video_id" type="xs:string" minOccurs="0" maxOccurs="unbounded"/>
+                    </xs:sequence>
+                </xs:complexType>
+            </xs:element>
+
+            <xs:element name="logros">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="logro" type="xs:string" minOccurs="0" maxOccurs="unbounded"/>
+                        </xs:sequence>
+                    </xs:complexType>
+            </xs:element>
+
+
+            </xs:sequence>
+            <!-- ATRIBUTOS ID-->
+            <xs:attribute name="id" use="required">
+                <xs:simpleType>
+                    <xs:restriction base="xs:string"> <!-- RESTRICCION PARA EL PATRON DEL ID-->
+                        <xs:pattern value="USR-[0-9]{3}"/>
+                    </xs:restriction>
+                </xs:simpleType>
+            </xs:attribute>
+
+        </xs:complexType>
+    </xs:element>
+</xs:schema>

@@ -1,0 +1,19 @@
+{
+  "nombre": "Manuel Martinez",
+  "nombre_usuario": "Manu_mtnz",
+  "email": "m.martinez@example.com",
+  "password": "Mm2026ab",
+  "edad": 21,
+  "fecha_registro": "2026-10-17",
+  "estatura": 1.78,
+  "peso": 72,
+  "premium": true,
+  "descripcion": "Me gusta cuidar mi salud, comer sano y hacer deporte regularmente.",
+  "foto_perfil": "perfil.jpg",
+  "videos_guardados": [],
+  "logros": [
+    "Perfil completado",
+    "Racha de 7 dias de actividad"
+  ],
+  "id": "USR-001"
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<usuario id="USR-001">
+    <nombre>Manuel Martinez</nombre>
+    <nombre_usuario>Manu_mtnz</nombre_usuario>
+    <email>m.martinez@example.com</email>
+    <password>Mm2026ab</password>
+    <edad>21</edad>
+    <fecha_registro>2026-10-17</fecha_registro>
+    <estatura>1.78</estatura>
+    <peso>72.5</peso>
+    <premium>true</premium>
+    <descripcion>Me gusta hacer deporte regularmente.</descripcion>
+    <foto_perfil>perfil.jpg</foto_perfil>
+    <videos_guardados>
+        <video_id>VID-001</video_id>
+        <video_id>VID-002</video_id>
+        <video_id>VID-003</video_id>
+    </videos_guardados>
+    <logros>
+        <logro>Primer video guardado</logro>
+        <logro>Usuario activo</logro>
+    </logros>
+</usuario>

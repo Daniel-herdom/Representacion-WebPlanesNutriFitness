@@ -1,0 +1,69 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title":"Usuario",
+    "type":"object",
+    "properties":{
+        "nombre":{
+            "type":"string"
+        },
+        "nombre_usuario":{
+            "type":"string",
+            "minLength": 4,
+            "maxLength": 15
+        },
+        "email":{
+            "type":"string"
+        },
+        "password":{
+            "type":"string",
+            "pattern":"[a-zA-Z0-9]{8,}"
+        },
+        "edad":{
+            "type":"integer",
+            "minimum": 13,
+            "maximum": 120
+        },
+        "fecha_registro":{
+            "type":"string",
+            "format":"date"
+        },
+        "estatura":{
+            "type":"number"
+        },
+        "peso":{
+            "type":"integer"
+        },
+        "premium":{
+            "type":"boolean"
+        },
+        "descripcion":{
+            "type":"string"
+        },
+        "foto_perfil":{
+            "type":"string"
+        },
+
+        "videos_guardados":{
+            "type":"array",
+                "items":{
+                    "type":"string"
+                    }
+        },
+
+        "logros":{
+            "type":"array",
+            "items":{
+                "type":"string"
+            }
+        },
+
+        "id":{
+            "type":"string",
+            "pattern":"USR-[0-9]{3}",
+            "description": "Atributo ID del usuario"
+        }
+    },
+    "required":["nombre", "nombre_usuario", "email", "password", "edad", "fecha_registro",
+    "estatura", "peso", "premium", "videos_guardados", "logros", "id"    
+    ]
+}
