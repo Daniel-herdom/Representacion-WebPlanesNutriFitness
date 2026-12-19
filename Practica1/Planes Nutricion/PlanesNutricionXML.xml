@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PlanesNutricion>
+	<Plan id="plan001">
+		<Objetivo>Ganancia de Masa Muscular</Objetivo>
+		<VelocidadPlan>3</VelocidadPlan>
+		<TipoDieta>Alta en Proteínas</TipoDieta>
+		<MenuDiario>
+			<Desayuno>
+				<Alimento>
+					<Nombre>Avena</Nombre>
+					<Cantidad>90.5</Cantidad>
+				</Alimento>
+				<Alimento>
+					<Nombre>Yogurt</Nombre>
+					<Cantidad>120</Cantidad>
+				</Alimento>
+				<Alimento>
+					<Nombre>Miel</Nombre>
+					<Cantidad>20</Cantidad>
+				</Alimento>
+			</Desayuno>
+			<Comida>
+				<Alimento>
+					<Nombre>Pollo</Nombre>
+					<Cantidad>200</Cantidad>
+				</Alimento>
+				<Alimento>
+					<Nombre>Arroz</Nombre>
+					<Cantidad>150</Cantidad>
+				</Alimento>
+				<Alimento>
+					<Nombre>Pan</Nombre>
+					<Cantidad>50</Cantidad>
+				</Alimento>
+				<Alimento>
+					<Nombre>Puré</Nombre>
+					<Cantidad>300</Cantidad>
+				</Alimento>
+			</Comida>
+			<Cena>
+				<Alimento>
+					<Nombre>Pescado</Nombre>
+					<Cantidad>200</Cantidad>
+				</Alimento>
+				<Alimento>
+					<Nombre>Verduras</Nombre>
+					<Cantidad>150</Cantidad>
+				</Alimento>
+			</Cena>
+			<Snacks>
+				<Alimento>
+					<Nombre>Batido de Proteínas</Nombre>
+					<Cantidad>300</Cantidad>
+				</Alimento>
+			</Snacks>
+		</MenuDiario>
+		<Agua>3.0</Agua>
+		<AptoCeliacos>false</AptoCeliacos>
+		<FechaCreacion>2026-11-10</FechaCreacion>
+	</Plan>
+	<Plan id="plan002">
+		<Objetivo>Pérdida de Grasa</Objetivo>
+		<VelocidadPlan>5</VelocidadPlan>
+		<TipoDieta>Baja en Carbohidratos</TipoDieta>
+		<MenuDiario>
+			<Desayuno>
+				<Alimento>
+					<Nombre>Yogurt</Nombre>
+					<Cantidad>120</Cantidad>
+				</Alimento>
+				<Alimento>
+					<Nombre>Miel</Nombre>
+					<Cantidad>10.5</Cantidad>
+				</Alimento>
+			</Desayuno>
+			<Comida>
+				<Alimento>
+					<Nombre>Pollo</Nombre>
+					<Cantidad>150</Cantidad>
+				</Alimento>
+				<Alimento>
+					<Nombre>Patata</Nombre>
+					<Cantidad>100</Cantidad>
+				</Alimento>
+			</Comida>
+		</MenuDiario>
+		<Agua>3.5</Agua>
+		<AptoCeliacos>true</AptoCeliacos>
+		<FechaCreacion>2026-01-15</FechaCreacion>
+	</Plan>
+</PlanesNutricion>

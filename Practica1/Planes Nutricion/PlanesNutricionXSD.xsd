@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+	<!-- Tipo restringido para objetivo -->
+	<xs:simpleType name="TypeObjetivo">
+		<xs:restriction base="xs:string">
+			<xs:enumeration value="Pérdida de Grasa"/>
+			<xs:enumeration value="Mantenimiento de Peso"/>
+			<xs:enumeration value="Ganancia de Masa Muscular"/>
+		</xs:restriction>
+	</xs:simpleType>
+
+	<!-- Tipo restringido para velocidad del plan -->
+		<xs:simpleType name="TypeVelocidadPlan">
+			<xs:restriction base="xs:integer">
+				<xs:minInclusive value="1"/>
+				<xs:maxInclusive value="5"/>
+			</xs:restriction>
+		</xs:simpleType>
+
+	<!-- Tipo restringido para tipo de dieta -->
+	<xs:simpleType name="TypeTipoDieta">
+		<xs:restriction base="xs:string">
+			<xs:enumeration value="Recomendada"/>
+			<xs:enumeration value="Alta en Proteínas"/>
+			<xs:enumeration value="Baja en Carbohidratos"/>
+			<xs:enumeration value="Keto"/>
+			<xs:enumeration value="Baja en Grasas"/>
+		</xs:restriction>
+	</xs:simpleType>
+
+	<!-- Elemento raíz -->
+	<xs:element name="PlanesNutricion">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="Plan" maxOccurs="unbounded">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="Objetivo" type="TypeObjetivo"/>
+							<xs:element name="VelocidadPlan" type="TypeVelocidadPlan"/>
+							<xs:element name="TipoDieta" type="TypeTipoDieta"/>
+							<xs:element name="MenuDiario">
+								<xs:complexType>
+									<xs:sequence>
+										<xs:element name="Desayuno" minOccurs="0">
+											<xs:complexType>
+												<xs:sequence>
+													<xs:element name="Alimento" maxOccurs="unbounded">
+														<xs:complexType>
+															<xs:sequence>
+																<xs:element name="Nombre" type="xs:string"/>
+																<xs:element name="Cantidad" type="xs:decimal"/>
+															</xs:sequence>
+														</xs:complexType>
+													</xs:element>
+												</xs:sequence>
+											</xs:complexType>
+										</xs:element>
+										<xs:element name="Comida" minOccurs="0">
+											<xs:complexType>
+												<xs:sequence>
+													<xs:element name="Alimento" maxOccurs="unbounded">
+														<xs:complexType>
+															<xs:sequence>
+																<xs:element name="Nombre" type="xs:string"/>
+																<xs:element name="Cantidad" type="xs:decimal"/>
+															</xs:sequence>
+														</xs:complexType>
+													</xs:element>
+												</xs:sequence>
+											</xs:complexType>
+										</xs:element>
+										<xs:element name="Cena" minOccurs="0">
+											<xs:complexType>
+												<xs:sequence>
+													<xs:element name="Alimento" maxOccurs="unbounded">
+														<xs:complexType>
+															<xs:sequence>
+																<xs:element name="Nombre" type="xs:string"/>
+																<xs:element name="Cantidad" type="xs:decimal"/>
+															</xs:sequence>
+														</xs:complexType>
+													</xs:element>
+												</xs:sequence>
+											</xs:complexType>
+										</xs:element>
+										<xs:element name="Snacks" minOccurs="0">
+											<xs:complexType>
+												<xs:sequence>
+													<xs:element name="Alimento" maxOccurs="unbounded">
+														<xs:complexType>
+															<xs:sequence>
+																<xs:element name="Nombre" type="xs:string"/>
+																<xs:element name="Cantidad" type="xs:decimal"/>
+															</xs:sequence>
+														</xs:complexType>
+													</xs:element>
+												</xs:sequence>
+											</xs:complexType>
+										</xs:element>
+									</xs:sequence>
+								</xs:complexType>
+							</xs:element>
+							<xs:element name="Agua" type="xs:decimal"/>
+							<xs:element name="AptoCeliacos" type="xs:boolean"/>
+							<xs:element name="FechaCreacion" type="xs:date"/>
+						</xs:sequence>
+						<xs:attribute name="id" type="xs:ID" use="required"/>
+					</xs:complexType>
+				</xs:element>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+</xs:schema>
