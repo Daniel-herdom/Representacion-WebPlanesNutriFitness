@@ -57,6 +57,19 @@
             }
         },
 
+        "plan_nutricion_activo": {
+            "type": "string",
+            "pattern": "^plan_[0-9]{3}$"
+        },
+        
+        "planes_fitness_activos": {
+            "type": "array",
+            "items": {
+                "type": "string",
+                "pattern": "^FIT-[0-9]{4}$"
+            }
+        },
+        
         "id":{
             "type":"string",
             "pattern":"USR-[0-9]{3}",
@@ -64,6 +77,6 @@
         }
     },
     "required":["nombre", "nombre_usuario", "email", "password", "edad", "fecha_registro",
-    "estatura", "peso", "premium", "videos_guardados", "logros", "id"    
+    "estatura", "peso", "premium", "videos_guardados", "logros", "id", "planes_fitness_activos"  
     ]
 }
