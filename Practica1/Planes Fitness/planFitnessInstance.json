@@ -8,6 +8,10 @@
   "requiereEquipamiento": true,
   "caloriasEstimadas": 450,
   "autor": "Carlos Trainer",
+  "autorId": "USR-002",
+  "planesNutricionRecomendados": [
+    "plan_001"
+  ],
   "ejercicios": [
     {
       "nombre": "Sentadillas con barra",

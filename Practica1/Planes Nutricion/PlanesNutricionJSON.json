@@ -1,0 +1,69 @@
+{
+	"id": "plan_001",
+	"Objetivo": "Ganancia de Masa Muscular",
+	"VelocidadPlan": 3,
+	"TipoDieta": "Alta en Proteínas",
+	"CreadoPor": "USR-002",
+	"PlanesFitnessRecomendados": [
+		"FIT-1234"
+	],
+	"PaisesDisponibles": [
+		"ES",
+		"MX",
+		"AR"
+	],
+	"SoloPremium": true,
+	"MenuDiario": {
+		"Desayuno": [
+		{
+			"Nombre": "Avena",
+			"Cantidad": 90.5
+		},
+		{
+			"Nombre": "Yogurt",
+			"Cantidad": 120
+		},
+		{
+			"Nombre": "Miel",
+			"Cantidad": 20
+		}
+		],
+		"Comida": [
+		{
+			"Nombre": "Pollo",
+			"Cantidad": 200
+		},
+		{
+			"Nombre": "Arroz",
+			"Cantidad": 150
+		},
+		{
+			"Nombre": "Pan",
+			"Cantidad": 50
+		},
+		{
+			"Nombre": "Puré",
+			"Cantidad": 300
+		}
+		],
+		"Cena": [
+		{
+			"Nombre": "Pescado",
+			"Cantidad": 200
+		},
+		{
+			"Nombre": "Verduras",
+			"Cantidad": 150
+		}
+		],
+		"Snacks": [
+		{
+			"Nombre": "Batido de Proteínas",
+			"Cantidad": 300
+		}
+		]
+	},
+	"Agua": 3.0,
+	"AptoCeliacos": false,
+	"FechaCreacion": "2026-10-11"
+}

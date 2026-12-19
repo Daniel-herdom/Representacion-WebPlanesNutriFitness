@@ -36,6 +36,17 @@
             "autor": {
                 "type": "string"
             },
+            "autorId": {
+                "type": "string",
+                "pattern": "^USR-[0-9]{3}$"
+            },
+            "planesNutricionRecomendados": {
+                "type": "array",
+                "items": {
+                    "type": "string",
+                    "pattern": "^plan_[0-9]{3}$"
+                }
+            },
             "ejercicios": {
                 "type": "array",
                 "items": {
@@ -49,5 +60,5 @@
                 }
             }
         },
-    "required": ["id", "titulo", "dificultad", "duracionSemanas", "fechaCreacion", "requiereEquipamiento", "autor", "ejercicios"]
+    "required": ["id", "titulo", "dificultad", "duracionSemanas", "fechaCreacion", "requiereEquipamiento", "autor", "ejercicios", "autorId", "planesNutricionRecomendados"]
 }
