@@ -15,5 +15,9 @@
     "Perfil completado",
     "Racha de 7 dias de actividad"
   ],
+  "plan_nutricion_activo": "plan_001",
+  "planes_fitness_activos": [
+    "FIT-1234"
+  ],
   "id": "USR-001"
 }
