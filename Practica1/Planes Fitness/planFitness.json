@@ -60,5 +60,5 @@
                 }
             }
         },
-    "required": ["id", "titulo", "dificultad", "duracionSemanas", "fechaCreacion", "requiereEquipamiento", "autor", "ejercicios", "autorID", "planesNutricionRecomendados"]
+    "required": ["id", "titulo", "dificultad", "duracionSemanas", "fechaCreacion", "requiereEquipamiento", "autor", "ejercicios", "autorId", "planesNutricionRecomendados"]
 }
