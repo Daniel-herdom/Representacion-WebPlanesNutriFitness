@@ -9,8 +9,8 @@
   "caloriasEstimadas": 450,
   "autor": [
     {
-      "nombre": Carlos,
-      "rol": Entrenador,
+      "nombre": "Carlos",
+      "rol": "Entrenador",
     }
   ]
   "autorId": "USR-002",
