@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="mYU6sd7Q9IHnU_gHP82r">
+    <mxGraphModel dx="1010" dy="551" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="6VmyaI4XB08Aj0v2IP8X-3" edge="1" parent="1" source="Be9yDMtcc6P0mNw7rski-1" style="edgeStyle=none;shape=wire;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;startArrow=diamondThin;startFill=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Be9yDMtcc6P0mNw7rski-10" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="250" y="60" as="sourcePoint" />
+            <mxPoint x="330" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Be9yDMtcc6P0mNw7rski-1" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=30;" value="PlanNutricion" vertex="1">
+          <mxGeometry height="240" width="240" as="geometry">
+            <mxRectangle height="30" width="120" x="10" y="10" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Be9yDMtcc6P0mNw7rski-8" parent="Be9yDMtcc6P0mNw7rski-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="- id: string&lt;div&gt;- Objetivo: enum&lt;/div&gt;&lt;div&gt;- VelocidadPlan: integer&lt;/div&gt;&lt;div&gt;- TipoDieta: enum&lt;/div&gt;&lt;div&gt;- CreadoPor: string&lt;/div&gt;&lt;div&gt;- PlanesFitnessRecomendados: string[]&lt;/div&gt;&lt;div&gt;- PaisesDisponibles: string[]&lt;/div&gt;&lt;div&gt;- SoloPremium: boolean&lt;/div&gt;&lt;div&gt;- Agua: number&lt;/div&gt;&lt;div&gt;- AptoCeliacos: boolean&lt;/div&gt;&lt;div&gt;- FechaCreacion: date&lt;/div&gt;" vertex="1">
+          <mxGeometry height="190" width="220" x="10" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Be9yDMtcc6P0mNw7rski-10" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=30;" value="MenuDiario" vertex="1">
+          <mxGeometry height="130" width="200" x="327.5" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="Be9yDMtcc6P0mNw7rski-11" parent="Be9yDMtcc6P0mNw7rski-10" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="- Desayuno: Alimento[] [0..*]&lt;div&gt;- Comida:&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Alimento[] [0..*]&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;- Cena:&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Alimento[] [0..*]&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;- Snacks:&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Alimento[] [0..*]&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="165" x="15" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="6VmyaI4XB08Aj0v2IP8X-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="30" width="30" x="240" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="6VmyaI4XB08Aj0v2IP8X-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="30" width="30" x="297.5" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="6VmyaI4XB08Aj0v2IP8X-6" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Alimento" vertex="1">
+          <mxGeometry height="120" width="130" x="362.5" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="6VmyaI4XB08Aj0v2IP8X-7" parent="6VmyaI4XB08Aj0v2IP8X-6" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="- Nombre: string&lt;div&gt;- Cantidad: number&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="105" x="12.5" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="6VmyaI4XB08Aj0v2IP8X-8" edge="1" parent="1" source="6VmyaI4XB08Aj0v2IP8X-6" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=diamondThin;endFill=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;startArrow=none;startFill=0;" target="Be9yDMtcc6P0mNw7rski-10" value="">
+          <mxGeometry relative="1" width="100" as="geometry">
+            <Array as="points" />
+            <mxPoint x="270" y="250" as="sourcePoint" />
+            <mxPoint x="370" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6VmyaI4XB08Aj0v2IP8X-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="20" width="20" x="405" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="6VmyaI4XB08Aj0v2IP8X-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="0..*" vertex="1">
+          <mxGeometry height="30" width="30" x="395" y="270" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
