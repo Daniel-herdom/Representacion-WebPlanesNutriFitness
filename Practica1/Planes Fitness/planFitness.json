@@ -55,6 +55,9 @@
                     "pattern": "^plan_[0-9]{3}$"
                 }
             },
+            "SoloPremium": {
+			        "type": "boolean"
+		        },
             "ejercicios": {
                 "type": "array",
                 "items": {
