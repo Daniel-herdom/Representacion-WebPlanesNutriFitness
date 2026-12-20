@@ -17,6 +17,7 @@
   "planesNutricionRecomendados": [
     "plan_001"
   ],
+  "SoloPremium": false,
   "ejercicios": [
     {
       "nombre": "Sentadillas con barra",
