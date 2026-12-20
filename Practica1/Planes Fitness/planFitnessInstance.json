@@ -7,7 +7,12 @@
   "fechaCreacion": "2026-10-17",
   "requiereEquipamiento": true,
   "caloriasEstimadas": 450,
-  "autor": "Carlos Trainer",
+  "autor": [
+    {
+      "nombre": Carlos,
+      "rol": Entrenador,
+    }
+  ]
   "autorId": "USR-002",
   "planesNutricionRecomendados": [
     "plan_001"
