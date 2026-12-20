@@ -34,7 +34,15 @@
                 "minimum": 0
             },
             "autor": {
-                "type": "string"
+                "type": "object",
+                "properties": {
+                    "nombre": {"type": "string"} ,
+                    "rol": {
+                        "type": "string",
+                        "enum": ["Entrenador", "Cliente"]
+                    }
+                },
+                "required": ["nombre", "rol"]   
             },
             "autorId": {
                 "type": "string",
