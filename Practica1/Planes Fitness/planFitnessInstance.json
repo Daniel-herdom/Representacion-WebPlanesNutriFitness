@@ -1,33 +1,41 @@
 {
-  "id": "FIT-1234",
-  "titulo": "Plan de Fuerza Total",
-  "descripcion": "Rutina intensiva orientada a la ganancia de masa muscular y fuerza base.",
-  "dificultad": "Intermedio",
-  "duracionSemanas": 12,
-  "fechaCreacion": "2026-10-17",
+  "id": "FIT-001",
+  "titulo": "Rutina Full Body 4 Días",
+  "descripcion": "Plan de entrenamiento completo para trabajar fuerza y resistencia general durante la semana.",
+  "fechaCreacion": "2026-03-10",
+  "estado": "Publicado",
+  "duracionSemanas": 6,
+  "nivelDificultad": "Intermedio",
+  "objetivo": "GananciaMuscular",
   "requiereEquipamiento": true,
   "caloriasEstimadas": 450,
-  "autor": [
-    {
-      "nombre": "Carlos",
-      "rol": "Entrenador"
-    }
-  ],
-  "autorId": "USR-002",
-  "planesNutricionRecomendados": [
-    "plan_001"
-  ],
-  "SoloPremium": false,
+  "soloPremium": false,
+  "autor": {
+    "id": "USR-002",
+    "nombre": "Carlos Ruiz",
+    "rol": "Entrenador"
+  },
   "ejercicios": [
     {
-      "nombre": "Sentadillas con barra",
+      "nombre": "Sentadilla con barra",
       "series": 4,
-      "repeticiones": 10
+      "repeticiones": "8-10",
+      "descansoSegundos": 90
     },
     {
       "nombre": "Press de banca",
+      "series": 4,
+      "repeticiones": "8-12",
+      "descansoSegundos": 90
+    },
+    {
+      "nombre": "Remo en polea",
       "series": 3,
-      "repeticiones": 12
+      "repeticiones": "10-12",
+      "descansoSegundos": 60
     }
+  ],
+  "planesNutricionRecomendados": [
+    "NUT-001"
   ]
 }
