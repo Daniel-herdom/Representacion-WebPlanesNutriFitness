@@ -10,9 +10,9 @@
   "autor": [
     {
       "nombre": "Carlos",
-      "rol": "Entrenador",
+      "rol": "Entrenador"
     }
-  ]
+  ],
   "autorId": "USR-002",
   "planesNutricionRecomendados": [
     "plan_001"
