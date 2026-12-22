@@ -1,98 +1,87 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://api.fitnessnutricion.local/schemas/plan-fitness.json",
-  "title": "PlanFitness",
-  "description": "Esquema de representación del recurso PlanFitness para la API REST.",
-  "type": "object",
-  "additionalProperties": false,
-  "required": [
-    "id",
-    "titulo",
-    "descripcion",
-    "fechaCreacion",
-    "estado",
-    "duracionSemanas",
-    "nivelDificultad",
-    "objetivo",
-    "requiereEquipamiento",
-    "autorId",
-    "planesNutricionRecomendados",
-    "soloPremium"
-  ],
-  "properties": {
-    "id": {
-      "type": "string",
-      "pattern": "^FIT-[0-9]{3}$",
-      "description": "Identificador único del plan de fitness."
-    },
-    "titulo": {
-      "type": "string",
-      "minLength": 3,
-      "maxLength": 120
-    },
-    "descripcion": {
-      "type": "string",
-      "minLength": 10,
-      "maxLength": 1000
-    },
-    "fechaCreacion": {
-      "type": "string",
-      "format": "date-time"
-    },
-    "estado": {
-      "type": "string",
-      "enum": [
-        "Borrador",
-        "Publicado",
-        "Archivado"
-      ]
-    },
-    "duracionSemanas": {
-      "type": "integer",
-      "minimum": 1,
-      "maximum": 52
-    },
-    "nivelDificultad": {
-      "type": "string",
-      "enum": [
-        "Principiante",
-        "Intermedio",
-        "Avanzado"
-      ]
-    },
-    "objetivo": {
-      "type": "string",
-      "enum": [
-        "PerdidaPeso",
-        "GananciaMuscular",
-        "Resistencia",
-        "Movilidad",
-        "SaludGeneral"
-      ]
-    },
-    "requiereEquipamiento": {
-      "type": "boolean"
-    },
-    "caloriasEstimadas": {
-      "type": ["integer", "null"],
-      "minimum": 50,
-      "maximum": 5000
-    },
-    "autorId": {
-      "type": "string",
-      "pattern": "^USR-[0-9]{3}$",
-      "description": "Identificador del usuario entrenador autor del plan."
-    },
-    "planesNutricionRecomendados": {
-      "type": "array",
-      "uniqueItems": true,
-      "items": {
-        "type": "string",
-        "pattern": "^NUT-[0-9]{3}$"
-      }
-    },
-    "soloPremium": {
-      "type": "boolean"
-    }
-  }
+        "title": "PlanesFitness",
+        "type": "object",
+        "properties": {
+            "id": {
+                "type": "string",
+                "pattern": "^FIT-[0-9]{4}$"
+            },
+            "titulo": {
+                "type": "string"
+            },
+            "descripcion": {
+                "type": "string"
+            },
+            "dificultad": {
+                "type": "string",
+                "enum": ["Principiante", "Intermedio", "Avanzado"]
+            },
+            "duracionSemanas": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 52
+            },
+            "fechaCreacion": {
+                "type": "string",
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+            },
+            "requiereEquipamiento": {
+                "type": "boolean"
+            },
+            "caloriasEstimadas": {
+                "type": "integer",
+                "minimum": 0
+            },
+            "autor": {
+                "type": "object",
+                "properties": {
+                    "nombre": {"type": "string"} ,
+                    "rol": {
+                        "type": "string",
+                        "enum": ["Entrenador", "Cliente"]
+                    }
+                },
+                "required": ["nombre", "rol"]   
+            },
+            "autorId": {
+                "type": "string",
+                "pattern": "^USR-[0-9]{3}$"
+            },
+            "planesNutricionRecomendados": {
+                "type": "array",
+                "items": {
+                    "type": "string",
+                    "pattern": "^plan_[0-9]{3}$"
+                }
+            },
+            "SoloPremium": {
+			    "type": "boolean"
+		    },
+            "ejercicios": {
+                "type": "array",
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "nombre": { "type": "string" },
+                        "series": { "type": "integer", "minimum": 1 },
+                        "repeticiones": { "type": "integer", "minimum": 1 }
+                    },
+                    "required": ["nombre", "series", "repeticiones"]
+                }
+            }
+        },
+    "required": [
+        "id",
+        "titulo",
+        "dificultad",
+        "duracionSemanas",
+        "fechaCreacion",
+        "requiereEquipamiento", 
+        "autor", 
+        "ejercicios", 
+        "autorId", 
+        "planesNutricionRecomendados",
+        "SoloPremium"
+    ]
 }
